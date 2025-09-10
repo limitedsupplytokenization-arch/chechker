@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airdrop Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="checker-card">
+            <div class="card-header">
+                <h2><i class="fas fa-search"></i> Email Check</h2>
+                <p>Enter your email address and check your Testnet v1 eligibility</p>
+            </div>
+
+            <form id="emailForm" class="email-form">
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input 
+                            type="email" 
+                            id="emailInput" 
+                            placeholder="example@email.com" 
+                            required
+                            autocomplete="email"
+                        >
+                    </div>
+                    <button type="submit" id="checkButton" class="check-btn">
+                        <i class="fas fa-search"></i>
+                        <span>Check</span>
+                    </button>
+                </div>
+            </form>
+
+            <div id="result" class="result-container" style="display: none;">
+                <div class="result-content">
+                    <div id="resultIcon" class="result-icon"></div>
+                    <div class="result-text">
+                        <h3 id="resultTitle"></h3>
+                        <p id="resultMessage"></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Checking...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
